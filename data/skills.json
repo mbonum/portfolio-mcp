@@ -1,0 +1,11 @@
+{
+  "skills": [
+    {"name": "Python", "category": "languages", "level": "advanced", "years": 4},
+    {"name": "TypeScript", "category": "languages", "level": "advanced", "years": 3},
+    {"name": "Next.js", "category": "frontend", "level": "advanced", "years": 1},
+    {"name": "Node.js", "category": "backend", "level": "advanced", "years": 3},
+    {"name": "Express", "category": "backend", "level": "advanced", "years": 1},
+    {"name": "PostgreSQL", "category": "databases", "level": "intermediate", "years": 4},
+    {"name": "Docker", "category": "devops", "level": "intermediate", "years": 3}
+  ]
+}

@@ -1,4 +1,4 @@
-# README
+# MCP portfolio
 
 ## Goal
 
@@ -11,6 +11,8 @@ Build an MCP (Model Context Protocol) server that exposes my skills, projects, a
 ```sh
 uv init portfolio-mcp
 cd portfolio-mcp
+uv venv
+source .venv/bin/activate
 uv add "mcp[cli]"
 ```
 
